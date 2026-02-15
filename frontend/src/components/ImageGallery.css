@@ -1,0 +1,183 @@
+/* Navbar Styling */
+.app-title {
+  background-color: #7f00ff; /* Maintain the original background color */
+  height: 80px; /* Navbar size */
+  display: flex; /* Align items horizontally */
+  align-items: center; /* Center items vertically */
+  justify-content: space-between; /* Space between elements */
+  padding: 0 20px; /* Horizontal padding */
+  color: #e8f5e9; /* Maintain text color */
+  font-size: 1.5rem; /* Increase font size */
+  font-weight: bold; /* Make text bold */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add shadow */
+}
+
+/* Global Variables for Colors, Fonts, and Transitions */
+:root {
+  --primary-color: #43a047;
+  --secondary-color: #66bb6a;
+  --accent-color: #ffb74d;
+  --primary-dark: #2e7d32;
+  --secondary-dark: #388e3c;
+  --error-color: #d32f2f;
+  --loading-color: #1976d2;
+  --bg-light: #ffffff;
+  --font-family: 'Poppins', sans-serif;
+  --transition-speed: 0.4s;
+}
+
+/* Smooth Body Styling */
+body {
+  background: linear-gradient(120deg, #e8f5e9, #ffffff);
+  font-family: var(--font-family);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  min-width: 100vw;
+  width: 100%;
+  display: block; /* Use block layout to eliminate center alignment */
+}
+
+/* Main Container with Glassmorphism Effect */
+.gallery-container {
+  margin: 3rem auto; /* Horizontally centered, but not vertically */
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  text-align: left; /* Align text to the left */
+  transition: transform var(--transition-speed) ease;
+}
+.gallery-container h1{
+  color: #101010;
+  top: -15px;
+  left: -10px;
+  letter-spacing: 1px;
+}
+/* Gallery Title */
+.gallery-title {
+  font-size: 3.4rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+  text-align: left; /* Align text to the left */
+}
+
+/* Upload Section */
+.upload-section {
+  display: flex;
+  justify-content: flex-start; /* Align items to the left */
+  align-items: center; /* Keep vertical alignment */
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.file-input {
+  padding: 1rem 1.5rem;
+  border: 2px dashed var(--primary-color);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+  color: var(--primary-color);
+  cursor: pointer;
+  transition: all var(--transition-speed) ease;
+}
+
+.file-input:hover, .file-input:focus {
+  border-color: var(--primary-dark);
+  transform: scale(1.08);
+}
+
+.upload-button {
+  padding: 1rem 2rem;
+  background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  transition: all var(--transition-speed) ease;
+}
+
+.upload-button:hover {
+  background: linear-gradient(45deg, var(--primary-dark), var(--secondary-dark));
+  transform: translateY(-4px);
+}
+
+/* Responsive Image Grid */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  padding: 0 1.5rem;
+  justify-content: start; /* Align grid items to the left */
+}
+
+/* Elegant Image Cards */
+.image-card {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Fix: Remove hidden padding issue */
+.image-card::before {
+  display: none;
+}
+
+/* Optional: Maintain aspect ratio for images */
+.image-card {
+  aspect-ratio: 16 / 9;
+}
+
+/* Ensure Images are Visible */
+.gallery-image {
+  width: 100%;
+  height: auto;
+  opacity: 1; /* Fix: Ensure images are visible */
+  transition: opacity var(--transition-speed) ease;
+}
+
+/* Hover Effect */
+.image-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* Fade-in Effect for Images */
+.gallery-image.loaded {
+  opacity: 1;
+}
+
+/* Styled Error & Loading Messages */
+.error-info, .loading-info {
+  text-align: left; /* Align messages to the left */
+  font-size: 1.2rem;
+  margin-top: 2rem;
+  font-weight: 600;
+}
+
+.error-info {
+  color: var(--error-color);
+}
+
+.loading-info {
+  color: var(--loading-color);
+  animation: fadeInOut 1.5s infinite alternate;
+}
+
+/* Animation for Loading Indicator */
+@keyframes fadeInOut {
+  0% { opacity: 0.4; }
+  100% { opacity: 1; }
+}

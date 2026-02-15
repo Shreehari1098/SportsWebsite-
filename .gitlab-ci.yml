@@ -1,0 +1,18 @@
+image: node:18-alpine 
+stages:
+  - build
+
+cache:
+  paths:
+    - frontend/node_modules/  
+before_script:
+  - cd frontend
+  - npm install  
+
+build:
+  stage: build
+  script:
+    - npm run build  
+  artifacts:
+    paths:
+      - frontend/dist/  

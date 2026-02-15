@@ -1,0 +1,158 @@
+  .login-container {
+    display: flex;
+    width: 100vw;
+    height: 100%;
+    min-height: 100vh;
+    justify-content: flex-start;
+    align-items: center;
+    background: url("large-basketball-sport-background-illustration-ai-generative.jpg") no-repeat center center/cover; /* Change to actual image path */
+  }
+
+  .login-box h2{
+    margin-left: -265px;
+    text-decoration:underline;
+    color: #9a9a9a;
+  }
+
+  .login-box {
+    margin-left: 550px;
+    margin-top: 20px;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+    color: white;
+  }
+
+    .input-group {
+    margin-top: 15px;
+    text-align: left;
+  }
+
+  .input-group label {
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .input-group input {
+    width: 328px;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    background: #222;
+    color: white;
+    outline: none;
+    border: none;
+  }
+
+  .forgot-password {
+    text-align: right;
+    font-size: 12px;
+    color: #aaa;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .forgot-password:hover {
+    color: white;
+  }
+
+  .login-button {
+    transition: all 0.8s ease;
+    width: 100%;
+    height: 40px;
+    margin-top: 15px;
+    border: 1.5px solid #d9d9d9;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background:transparent;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+  }
+  .login-button:hover{
+    transition: all 0.8 ease;
+    color:rgb(46, 46, 46);
+    background-color: #b6b6b6;
+  }
+
+
+  .separator {
+    margin: 15px 0;
+    color: #ccc;
+    font-size: 14px;
+  }
+
+  .dont{
+    font-family: "Poppins";
+    color: #d9d9d9;
+    font-weight: bold;
+    margin-left: -170px;
+  }
+
+  .dont a{
+    color: rgb(153, 153, 153);
+    font-weight: bold;
+  }
+
+  .googlelogin {
+    font-family: "Poppins"; 
+    border-radius: 20px;   
+  }
+
+  .recaptcha{
+    margin-left: 1230px;
+    margin-top: 3px;
+  }
+
+  .logo h3 {
+    font-family: "Afacad";
+    letter-spacing: 8px;
+    position: absolute;
+    top: 20px;
+    left: 62px;
+    margin: 10px;
+    font-size: 18px;
+    background: linear-gradient(90deg, #ff6a00, #ee0979, #00c9ff, #92fe9d);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientAnimation 4s ease infinite;
+  }
+
+
+  .logo img{
+    width: 30px;
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    margin: 10px;
+  }
+
+  .logo img:hover{
+      animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  @keyframes float {
+    0% {
+      box-shadow: 0 5px 15px 0px rgba(0,0,0,0.6);
+      transform: translatey(0px);
+    }
+    50% {
+      box-shadow: 0 25px 15px 0px rgba(0,0,0,0.2);
+      transform: translatey(-20px);
+    }
+    100% {
+      box-shadow: 0 5px 15px 0px rgba(0,0,0,0.6);
+      transform: translatey(0px);
+    }
+  }

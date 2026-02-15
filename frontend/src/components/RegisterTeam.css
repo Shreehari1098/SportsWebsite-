@@ -1,0 +1,90 @@
+/* RegisterTeam.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+
+.register-team-container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+.register-team-container h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 10px;
+}
+
+.register-team-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-team-container input {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.register-team-container input:focus {
+  border-color: #4CAF50;
+  outline: none;
+}
+
+.register-team-container button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.register-team-container button:hover {
+  background-color: #45a049;
+}
+
+.message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.success {
+  color: #28a745;
+}
+
+.error {
+  color: #dc3545;
+}
+
+input[type="text"]::placeholder {
+  color: #999;
+}
+
+h3 {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 500px) {
+  .register-team-container {
+    width: 90%;
+    padding: 20px;
+  }
+}

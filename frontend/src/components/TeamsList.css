@@ -1,0 +1,79 @@
+.teams-list-container {
+  max-width: 800px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.teams-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.teams-table th, .teams-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.fixture-button, .back-button {
+  margin: 20px;
+  padding: 10px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.fixture-button:hover, .back-button:hover {
+  background: #218838;
+}
+
+.fixture-bracket {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.bracket-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.round {
+  margin: 0 20px;
+}
+
+.match {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+  position: relative;
+}
+
+.team-box {
+  padding: 10px;
+  border: 1px solid black;
+  min-width: 100px;
+  background: white;
+}
+
+.vs {
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.match::after {
+  content: "";
+  width: 2px;
+  height: 20px;
+  background: black;
+  position: absolute;
+  left: 50%;
+  top: 100%;
+}
+
+.match:last-child::after {
+  display: none;
+}

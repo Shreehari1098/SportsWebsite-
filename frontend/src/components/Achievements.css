@@ -1,0 +1,100 @@
+/* 🎨 Achievements.css */
+
+/* 🌟 General Styles */
+.achievements {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* 🏆 Title */
+  .achievements h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  /* ❌ No Certificates Message */
+  .no-certificates p {
+    font-size: 16px;
+    color: #888;
+  }
+  
+  /* 🖼️ Certificate Gallery */
+  .certificate-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  .certificate-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.2s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .certificate-img:hover {
+    transform: scale(1.1);
+  }
+  
+  /* 📤 Upload Section */
+  .upload-section {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .upload-section h3 {
+    font-size: 18px;
+    color: #444;
+  }
+  
+  input[type="file"] {
+    margin: 10px 0;
+    padding: 5px;
+  }
+  
+  /* 🖼️ Image Preview */
+  .preview-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+  /* 🚀 Upload Button */
+  button {
+    background: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease-in-out;
+  }
+  
+  button:hover {
+    background: #0056b3;
+  }
+  
+  /* ✅ Success / Error Messages */
+  .upload-section p {
+    font-size: 14px;
+    margin-top: 10px;
+    color: green;
+  }
+  
+  .upload-section p.error {
+    color: red;
+  }
+  

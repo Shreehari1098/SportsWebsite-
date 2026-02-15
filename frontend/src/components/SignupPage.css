@@ -1,0 +1,141 @@
+body {
+    font-family: "Poppins";
+}
+
+.h1{
+  margin-bottom: 0%;
+  color: #333;
+}
+
+.form-section h2{
+  text-decoration:underline;
+  color: #dfdfdf;
+}
+
+  .signup-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.signup-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("maxim-hopman-xyDkHkvDYp4-unsplash.jpg") no-repeat center center/cover;
+    filter: blur(5px);
+    z-index: -1;
+}
+
+.signup-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.751); /* Optional: add slight background for contrast */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+  .form-section {
+    background: #171717a6;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.692);
+    text-align: center;
+    width: 500px;
+    color: white;
+    display: grid;
+    place-items: center;
+  }
+
+  h1 {
+    font-family: "Afacad";
+    letter-spacing: 8px;
+    position: absolute;
+    top: 20px;
+    left: 62px;
+    margin: 10px;
+    font-size: 18px;
+    background: linear-gradient(90deg, #ff6a00, #ee0979, #00c9ff, #92fe9d);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientAnimation 4s ease infinite;
+  }
+
+  p {
+    font-size: 10px;
+    color: #000;
+  }
+
+  .signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .signup-form label{
+    text-align: left;
+    margin-left: 3px;
+    font-size: 12px;
+    font-weight: 50px;
+    margin-bottom: -10px;
+  } 
+  
+  .signup-form input {
+    font-family: "Poppins";
+    box-shadow: 0 4px 6px  rgba(0, 0, 0, 0.793);
+    padding: 10px;
+    margin-bottom: 5px;
+    font-size: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 320px;
+  }
+  
+  .registerbutton {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .or-text {
+    font-family: "Poppins";
+    text-align: center;
+    font-size: 15px;  
+  }
+
+  .register-button{
+    margin-bottom: -10px;
+    margin-top: 10px;
+    font-family: "Poppins";
+    font-size: 13px;
+  }
+  
+  .login{
+    margin-top: 10px;
+    margin-left: 0px;
+    font-size: 12px;
+    color: #c0c0c0;
+  }
+
+  a:hover{
+    color: #faa519;
+  }

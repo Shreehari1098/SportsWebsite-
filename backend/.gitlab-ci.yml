@@ -1,0 +1,32 @@
+image: docker:latest  # Use Docker as the base image
+
+variables:
+  IMAGE_NAME: $CI_REGISTRY_IMAGE  # GitLab Container Registry
+  IMAGE_TAG: latest  # Tag for the image
+
+services:
+  - docker:dind  # Enable Docker-in-Docker
+
+stages:
+  - build
+  - test
+
+
+# -------------------- BUILD STAGE --------------------
+build:
+  stage: build
+  script:
+    - docker build -t $IMAGE_NAME:$IMAGE_TAG .
+  only:
+    - shreehari  # Run only on the my branch
+
+# -------------------- TEST STAGE --------------------
+test:
+  stage: test
+  before_script:
+    - apk add --no-cache nodejs npm  # Install Node.js & npm
+  script:
+    - npm install
+    - npm test
+  only:
+    - shreehari
